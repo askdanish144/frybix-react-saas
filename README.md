@@ -62,9 +62,6 @@ npm run dev
 Crafted with attention to detail by **Danish Ali**  
 Full Stack Developer | Graphic Designer
 
-🌐 Portfolio: https://www.danishali.site  
-📧 Email: askdanish144@gmail.com
-
 ---
 
 ## 📬 Interested in a website like this?
